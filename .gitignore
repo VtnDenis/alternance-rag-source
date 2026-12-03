@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets locaux
+.env
+
+# Snapshots et cache locaux ; le corpus d'exemples reste versionné
+donnees/*.jsonl
+donnees/cache/
+donnees/snapshots/

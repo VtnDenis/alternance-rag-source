@@ -1,0 +1,9 @@
+openai
+requests
+pypdf
+gradio==6.33.0
+chromadb
+rank-bm25
+numpy
+python-dotenv
+pytest
