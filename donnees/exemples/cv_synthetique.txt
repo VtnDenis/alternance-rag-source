@@ -1,0 +1,22 @@
+Camille Exemple
+Étudiante fictive en Master 2 informatique, parcours données et intelligence artificielle
+Courriel : camille.exemple@exemple.invalid — Téléphone : 06 00 00 00 00
+
+FORMATION
+2025–2027 — Master informatique, données et IA (université fictive, Paris)
+2022–2025 — Licence informatique (université fictive, Lyon)
+
+EXPÉRIENCES
+2025 — Stage de 3 mois, analyse de données (entreprise fictive)
+  Nettoyage de jeux de données clients et création de tableaux de bord.
+2024 — Projet universitaire, moteur de recherche documentaire
+  Indexation de documents avec Python et évaluation de la pertinence des résultats.
+
+COMPÉTENCES
+Langages : Python, SQL, JavaScript
+Données : pandas, scikit-learn, requêtes SQL, visualisation
+Outils : Git, Docker, notebooks Jupyter
+Langues : français courant, anglais technique
+
+CENTRES D'INTÉRÊT
+Lecture, randonnée, contribution à des projets open source fictifs
