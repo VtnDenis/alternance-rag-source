@@ -98,7 +98,7 @@ Les tests couvrent la configuration, la normalisation d'une réponse inspirée d
 - L'endpoint de recherche ne propose pas de pagination : l'API plafonne à 450 résultats (150 par source) et à 60 appels par minute. Le client ne prétend donc pas récupérer l'intégralité des offres.
 - Le département est déduit de l'adresse, pas fourni directement par l'API ; les adresses sans code postal donnent un département vide.
 - Le schéma de l'API peut évoluer. Les champs absents ou nuls sont tolérés et normalisés à `null`, mais les offres sans titre ou sans identifiant sont ignorées.
-- Les embeddings et le modèle de chat sont configurés mais pas encore appelés.
+- Le modèle de chat est configuré mais n'est pas encore appelé. L'endpoint d'embeddings d'OpenCode Go a répondu 404 lors de la validation de la clé ; le fournisseur d'embeddings reste à confirmer avant le RAG.
 
 ## Confidentialité
 
