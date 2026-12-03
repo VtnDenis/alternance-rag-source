@@ -1,0 +1,120 @@
+{
+  "jobs": [
+    {
+      "identifier": {
+        "partner_job_id": "b16a546a-e61f-4028-b5a3-1a7bbfaa4e3d",
+        "id": "6687165396d52b5e01b40954",
+        "partner_label": "France Travail"
+      },
+      "workplace": {
+        "name": "Atelier Datafiction",
+        "description": "Entreprise fictive spécialisée dans le traitement de données pour l'industrie.",
+        "website": "https://exemple.invalid",
+        "siret": "13002526500013",
+        "location": {
+          "address": "20 AVENUE DE SEGUR 75007 PARIS",
+          "geopoint": {
+            "type": "Point",
+            "coordinates": [2.308628, 48.850699]
+          }
+        },
+        "brand": null,
+        "legal_name": "ATELIER DATAFICTION",
+        "size": "10-19",
+        "domain": {
+          "idcc": 1979,
+          "opco": "OPCO 2i",
+          "naf": {
+            "code": "6201Z",
+            "label": "Programmation informatique"
+          }
+        }
+      },
+      "apply": {
+        "url": "https://exemple.invalid/postuler/b16a546a",
+        "recipient_id": null
+      },
+      "contract": {
+        "start": "2026-09-01T00:00:00.000Z",
+        "start_type": "precise_date",
+        "start_is_flexible": true,
+        "duration": 24,
+        "type": ["Apprentissage"],
+        "remote": "hybrid"
+      },
+      "offer": {
+        "title": "Data Scientist en alternance",
+        "desired_skills": ["Rigueur", "Travail en équipe"],
+        "to_be_acquired_skills": ["Industrialisation de modèles"],
+        "access_conditions": ["Niveau bac+5 en informatique ou statistiques"],
+        "opening_count": 1,
+        "publication": {
+          "creation": "2026-05-12T08:00:00.000Z",
+          "expiration": "2026-08-01T00:00:00.000Z"
+        },
+        "rome_codes": ["M1805", "M1802"],
+        "description": "Conception et évaluation de modèles de prévision sur des données industrielles fictives.",
+        "target_diploma": {
+          "european": "7",
+          "label": "Master"
+        },
+        "status": "Active",
+        "to_applicant_questions": []
+      },
+      "is_delegated": false
+    },
+    {
+      "identifier": {
+        "partner_job_id": "offre-42",
+        "id": null,
+        "partner_label": "offres_emploi_lba"
+      },
+      "workplace": {
+        "name": null,
+        "description": null,
+        "website": null,
+        "siret": null,
+        "location": {
+          "address": "12 RUE DES TESTS 97400 SAINT-DENIS",
+          "geopoint": {
+            "type": "Point",
+            "coordinates": [55.45, -20.88]
+          }
+        },
+        "brand": "Nuage Boréal",
+        "legal_name": null,
+        "size": null,
+        "domain": {
+          "idcc": null,
+          "opco": null,
+          "naf": null
+        }
+      },
+      "apply": {
+        "url": "https://exemple.invalid/postuler/offre-42"
+      },
+      "contract": {
+        "start": null,
+        "start_type": null,
+        "start_is_flexible": null,
+        "duration": null,
+        "type": ["Professionnalisation"],
+        "remote": "remote"
+      },
+      "offer": {
+        "title": "Développeur Python",
+        "description": "Développement d'outils internes en Python pour une équipe data fictive.",
+        "publication": {
+          "creation": null,
+          "expiration": null
+        },
+        "rome_codes": ["M1805"],
+        "target_diploma": null,
+        "status": "Active"
+      },
+      "is_delegated": false
+    }
+  ],
+  "recruiters": [],
+  "warnings": []
+}
