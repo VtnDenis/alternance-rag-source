@@ -10,6 +10,7 @@ def _configuration(cle_lba="cle-test"):
         lba_api_key=cle_lba,
         openai_api_key=None,
         openai_base_url="https://opencode.ai/inference/go/v1",
+        openai_embedding_base_url="https://opencode.ai/inference/go/openai/v1",
         openai_chat_model="deepseek-v4.1-flash",
         openai_embedding_model="text-embedding-3-small",
     )

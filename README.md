@@ -40,7 +40,8 @@ Copier `.env.example` vers `.env`, puis renseigner les clés localement. `.env` 
 | --- | --- | --- |
 | `LBA_API_KEY` | Clé de l'API La bonne alternance, obligatoire pour le mode live | vide |
 | `OPENAI_API_KEY` | Clé fournie par l'utilisateur pour OpenCode Go | vide |
-| `OPENAI_BASE_URL` | Endpoint compatible OpenAI | `https://opencode.ai/inference/go/v1` |
+| `OPENAI_BASE_URL` | Endpoint de chat compatible OpenAI | `https://opencode.ai/inference/go/v1` |
+| `OPENAI_EMBEDDING_BASE_URL` | Endpoint des embeddings OpenCode Go | `https://opencode.ai/inference/go/openai/v1` |
 | `OPENAI_CHAT_MODEL` | Modèle de chat | `deepseek-v4.1-flash` |
 | `OPENAI_EMBEDDING_MODEL` | Modèle d'embedding pour le futur RAG | `text-embedding-3-small` |
 
@@ -98,7 +99,7 @@ Les tests couvrent la configuration, la normalisation d'une réponse inspirée d
 - L'endpoint de recherche ne propose pas de pagination : l'API plafonne à 450 résultats (150 par source) et à 60 appels par minute. Le client ne prétend donc pas récupérer l'intégralité des offres.
 - Le département est déduit de l'adresse, pas fourni directement par l'API ; les adresses sans code postal donnent un département vide.
 - Le schéma de l'API peut évoluer. Les champs absents ou nuls sont tolérés et normalisés à `null`, mais les offres sans titre ou sans identifiant sont ignorées.
-- Le modèle de chat est configuré mais n'est pas encore appelé. L'endpoint d'embeddings d'OpenCode Go a répondu 404 lors de la validation de la clé ; le fournisseur d'embeddings reste à confirmer avant le RAG.
+- Le modèle de chat est configuré mais n'est pas encore appelé. L'endpoint d'embeddings OpenCode Go a été vérifié : HTTP 200 avec `text-embedding-3-small` et des vecteurs de 1536 dimensions.
 
 ## Confidentialité
 
