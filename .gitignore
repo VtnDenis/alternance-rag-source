@@ -6,7 +6,10 @@ __pycache__/
 # Secrets locaux
 .env
 
+# CV et rapports PDF : jamais versionnés par accident
+*.pdf
+
 # Snapshots et cache locaux ; le corpus d'exemples reste versionné
-donnees/*.jsonl
+donnees/offres.jsonl
 donnees/cache/
 donnees/snapshots/
