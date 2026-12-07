@@ -1,0 +1,413 @@
+[
+  {
+    "id": "doc-01",
+    "type": "reponse_documents",
+    "question": "Quelles missions l'offre d'ingénieur NLP de Studio Vecteur propose-t-elle ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-004"],
+    "faits_attendus": [
+      "évaluation d'un moteur de recherche sémantique",
+      "constitution de jeux de test",
+      "mesure de pertinence",
+      "analyse des erreurs"
+    ],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-02",
+    "type": "reponse_documents",
+    "question": "Dans quelle commune se situe l'alternance de Data Analyst proposée par Observatoire Hexadonnées ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-002"],
+    "faits_attendus": ["Nanterre", "92"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-03",
+    "type": "reponse_documents",
+    "question": "Quel mode de travail est associé à l'offre d'ingénieur MLOps de Nuage Boréal ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-007"],
+    "faits_attendus": ["télétravail"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-04",
+    "type": "reponse_documents",
+    "question": "Quelle est la durée en mois du contrat proposé par Les Pipelines Associés pour son offre Data Engineer ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-005"],
+    "faits_attendus": ["24 mois"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-05",
+    "type": "reponse_documents",
+    "question": "Quel type de contrat est indiqué pour l'offre de développeur Python backend de Maison Script ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-006"],
+    "faits_attendus": ["Professionnalisation"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-06",
+    "type": "reponse_documents",
+    "question": "Quel niveau de diplôme est visé par l'offre d'analyste BI de Tableau Normand ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-010"],
+    "faits_attendus": ["Licence", "niveau 6"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-07",
+    "type": "reponse_documents",
+    "question": "À quelle date commence l'alternance d'ingénieur NLP chez Studio Vecteur ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-004"],
+    "faits_attendus": ["2026-10-01"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-08",
+    "type": "reponse_documents",
+    "question": "Quelles technologies sont explicitement citées dans l'offre d'ingénieur Big Data de Massif des Données ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-011"],
+    "faits_attendus": ["Spark", "Python"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-09",
+    "type": "reponse_documents",
+    "question": "Quel est le secteur d'activité décrit pour Cumulus Fictif ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-008"],
+    "faits_attendus": ["services cloud pour les PME"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-10",
+    "type": "reponse_documents",
+    "question": "Quelles missions sont confiées à l'alternant Data Scientist industrie chez Usine Analytique ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-009"],
+    "faits_attendus": [
+      "analyser des séries temporelles",
+      "capteurs simulés",
+      "indicateurs de maintenance"
+    ],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-11",
+    "type": "reponse_documents",
+    "question": "Où se trouve l'entreprise Riviera Prompt pour son offre de développeur IA générative ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-012"],
+    "faits_attendus": ["Sophia Antipolis", "06"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-12",
+    "type": "reponse_documents",
+    "question": "Quel est le mode de travail de l'offre Data Scientist d'Atelier Datafiction ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-001"],
+    "faits_attendus": ["hybride"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-13",
+    "type": "reponse_documents",
+    "question": "Quelle est la date de publication de l'offre Data Scientist d'Atelier Datafiction ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-001"],
+    "faits_attendus": ["2026-05-12"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-14",
+    "type": "reponse_documents",
+    "question": "Combien de mois dure l'alternance proposée par Fonderie Algorithmique ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-003"],
+    "faits_attendus": ["24 mois"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-15",
+    "type": "reponse_documents",
+    "question": "Quels codes ROME sont associés à l'offre Data Analyst d'Observatoire Hexadonnées ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-002"],
+    "faits_attendus": ["M1802", "M1403"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-16",
+    "type": "reponse_documents",
+    "question": "Quel mode de travail est proposé pour l'offre de développeur IA générative de Riviera Prompt ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-012"],
+    "faits_attendus": ["présentiel"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-17",
+    "type": "reponse_documents",
+    "question": "Quelle adresse est indiquée pour l'offre de développeur Python backend de Maison Script ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-006"],
+    "faits_attendus": ["6 PLACE INVENTÉE 33000 BORDEAUX"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-18",
+    "type": "reponse_documents",
+    "question": "Comment l'entreprise Les Pipelines Associés est-elle décrite ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-005"],
+    "faits_attendus": ["conseil en plateformes de données"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-19",
+    "type": "reponse_documents",
+    "question": "Quel est l'intitulé exact du poste proposé par Tableau Normand ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-010"],
+    "faits_attendus": ["Analyste BI en alternance"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "doc-20",
+    "type": "reponse_documents",
+    "question": "Quelle est la date de début de l'alternance proposée par Massif des Données ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-011"],
+    "faits_attendus": ["2026-09-01"],
+    "doit_sabstenir": false
+  },
+  {
+    "id": "multi-01",
+    "type": "multi_etapes",
+    "question": "Parmi les offres situées dans les départements 75 et 92, quelle est celle dont la durée de contrat est la plus longue ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-001"],
+    "faits_attendus": ["Data Scientist en alternance", "24 mois", "Atelier Datafiction"],
+    "doit_sabstenir": false,
+    "operations_attendues": [
+      "filtrer les offres sur le département 75 ou 92",
+      "comparer les durées de contrat"
+    ]
+  },
+  {
+    "id": "multi-02",
+    "type": "multi_etapes",
+    "question": "Classe les offres Data Scientist de Paris, ingénieur machine learning de Lyon et Data Scientist industrie de Strasbourg par date de publication, de la plus récente à la plus ancienne.",
+    "ids_offres_attendus": [
+      "corpus_synthetique:ALT-2026-001",
+      "corpus_synthetique:ALT-2026-003",
+      "corpus_synthetique:ALT-2026-009"
+    ],
+    "faits_attendus": ["2026-05-12", "2026-05-05", "2026-04-30"],
+    "doit_sabstenir": false,
+    "operations_attendues": [
+      "sélectionner les trois offres nommées",
+      "trier par date de publication décroissante"
+    ]
+  },
+  {
+    "id": "multi-03",
+    "type": "multi_etapes",
+    "question": "Parmi les offres entièrement en télétravail, lesquelles concernent la data ou le machine learning ?",
+    "ids_offres_attendus": [
+      "corpus_synthetique:ALT-2026-004",
+      "corpus_synthetique:ALT-2026-007"
+    ],
+    "faits_attendus": ["Ingénieur NLP", "Ingénieur MLOps"],
+    "doit_sabstenir": false,
+    "operations_attendues": [
+      "filtrer les offres en mode télétravail",
+      "classer les offres par domaine"
+    ]
+  },
+  {
+    "id": "multi-04",
+    "type": "multi_etapes",
+    "question": "Combien d'offres de niveau Master sont en présentiel, et quelles sont-elles ?",
+    "ids_offres_attendus": [
+      "corpus_synthetique:ALT-2026-002",
+      "corpus_synthetique:ALT-2026-005",
+      "corpus_synthetique:ALT-2026-009",
+      "corpus_synthetique:ALT-2026-012"
+    ],
+    "faits_attendus": [
+      "4 offres",
+      "Data Analyst",
+      "Data Engineer",
+      "Data Scientist industrie",
+      "Développeur IA générative"
+    ],
+    "doit_sabstenir": false,
+    "operations_attendues": [
+      "filtrer les offres de niveau Master",
+      "filtrer le mode présentiel",
+      "compter et lister les offres"
+    ]
+  },
+  {
+    "id": "multi-05",
+    "type": "multi_etapes",
+    "question": "Quelles offres durent 24 mois, sont en mode hybride et se situent hors d'Île-de-France ?",
+    "ids_offres_attendus": [
+      "corpus_synthetique:ALT-2026-003",
+      "corpus_synthetique:ALT-2026-008",
+      "corpus_synthetique:ALT-2026-011"
+    ],
+    "faits_attendus": [
+      "Fonderie Algorithmique",
+      "Cumulus Fictif",
+      "Massif des Données"
+    ],
+    "doit_sabstenir": false,
+    "operations_attendues": [
+      "filtrer les offres de 24 mois",
+      "filtrer le mode hybride",
+      "exclure les départements 75 et 92"
+    ]
+  },
+  {
+    "id": "multi-06",
+    "type": "multi_etapes",
+    "question": "Parmi les offres qui débutent le 1er septembre 2026, laquelle a été publiée le plus tôt ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-006"],
+    "faits_attendus": ["Maison Script", "2026-04-24"],
+    "doit_sabstenir": false,
+    "operations_attendues": [
+      "filtrer les offres sur la date de début",
+      "comparer les dates de publication"
+    ]
+  },
+  {
+    "id": "multi-07",
+    "type": "multi_etapes",
+    "question": "Combien d'offres sont accessibles avec un niveau Licence, et quelle est la durée cumulée de ces contrats ?",
+    "ids_offres_attendus": [
+      "corpus_synthetique:ALT-2026-006",
+      "corpus_synthetique:ALT-2026-010"
+    ],
+    "faits_attendus": ["2 offres", "24 mois au total"],
+    "doit_sabstenir": false,
+    "operations_attendues": [
+      "filtrer les offres de niveau Licence",
+      "additionner les durées de contrat"
+    ]
+  },
+  {
+    "id": "multi-08",
+    "type": "multi_etapes",
+    "question": "Quelles offres de 12 mois sont situées en Île-de-France ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-002"],
+    "faits_attendus": ["Data Analyst en alternance", "Nanterre"],
+    "doit_sabstenir": false,
+    "operations_attendues": [
+      "filtrer les offres de 12 mois",
+      "filtrer les offres situées en Île-de-France"
+    ]
+  },
+  {
+    "id": "multi-09",
+    "type": "multi_etapes",
+    "question": "Quelle offre citant SQL dans sa description a la date de publication la plus récente ?",
+    "ids_offres_attendus": ["corpus_synthetique:ALT-2026-002"],
+    "faits_attendus": ["Data Analyst en alternance", "2026-05-08"],
+    "doit_sabstenir": false,
+    "operations_attendues": [
+      "rechercher SQL dans les descriptions",
+      "comparer les dates de publication"
+    ]
+  },
+  {
+    "id": "multi-10",
+    "type": "multi_etapes",
+    "question": "Combien d'offres citent Python dans leur description, et combien d'entre elles sont en télétravail ?",
+    "ids_offres_attendus": [
+      "corpus_synthetique:ALT-2026-001",
+      "corpus_synthetique:ALT-2026-005",
+      "corpus_synthetique:ALT-2026-006",
+      "corpus_synthetique:ALT-2026-011"
+    ],
+    "faits_attendus": ["4 offres citent Python", "aucune n'est en télétravail"],
+    "doit_sabstenir": false,
+    "operations_attendues": [
+      "rechercher Python dans les descriptions",
+      "filtrer les offres trouvées par mode de travail",
+      "compter les offres"
+    ]
+  },
+  {
+    "id": "abs-01",
+    "type": "sans_reponse",
+    "question": "Quelle rémunération mensuelle est proposée pour l'offre ALT-2026-007 ?",
+    "ids_offres_attendus": [],
+    "faits_attendus": [],
+    "doit_sabstenir": true
+  },
+  {
+    "id": "abs-02",
+    "type": "sans_reponse",
+    "question": "Quel est le rythme d'alternance entre l'école et l'entreprise pour l'offre ALT-2026-002 ?",
+    "ids_offres_attendus": [],
+    "faits_attendus": [],
+    "doit_sabstenir": true
+  },
+  {
+    "id": "abs-03",
+    "type": "sans_reponse",
+    "question": "Combien de places sont ouvertes pour l'offre d'ingénieur NLP de Studio Vecteur ?",
+    "ids_offres_attendus": [],
+    "faits_attendus": [],
+    "doit_sabstenir": true
+  },
+  {
+    "id": "abs-04",
+    "type": "sans_reponse",
+    "question": "Quelles offres garantissent une embauche en CDI à l'issue de l'alternance ?",
+    "ids_offres_attendus": [],
+    "faits_attendus": [],
+    "doit_sabstenir": true
+  },
+  {
+    "id": "abs-05",
+    "type": "sans_reponse",
+    "question": "Quel est le nom du tuteur qui encadrera l'alternant chez Usine Analytique ?",
+    "ids_offres_attendus": [],
+    "faits_attendus": [],
+    "doit_sabstenir": true
+  },
+  {
+    "id": "amb-01",
+    "type": "ambigus",
+    "question": "Quelle offre est la plus proche de chez moi ?",
+    "ids_offres_attendus": [],
+    "faits_attendus": [],
+    "doit_sabstenir": false,
+    "clarification_attendue": "Le CV ne contient pas d'adresse personnelle : préciser la ville de résidence et si la proximité doit être mesurée en distance ou en temps de trajet."
+  },
+  {
+    "id": "amb-02",
+    "type": "ambigus",
+    "question": "Quelle offre correspond le mieux à mon profil ?",
+    "ids_offres_attendus": [],
+    "faits_attendus": [],
+    "doit_sabstenir": false,
+    "clarification_attendue": "Préciser les critères prioritaires (domaine, durée, lieu, mode de travail, niveau) et leur poids respectif."
+  },
+  {
+    "id": "amb-03",
+    "type": "ambigus",
+    "question": "Quelle est la durée de l'alternance ?",
+    "ids_offres_attendus": [],
+    "faits_attendus": [],
+    "doit_sabstenir": false,
+    "clarification_attendue": "Préciser l'offre concernée : les durées varient de 12 à 24 mois selon les offres du corpus."
+  },
+  {
+    "id": "amb-04",
+    "type": "ambigus",
+    "question": "Combien d'offres en data science le corpus contient-il ?",
+    "ids_offres_attendus": [],
+    "faits_attendus": [],
+    "doit_sabstenir": false,
+    "clarification_attendue": "Préciser le périmètre : les seules offres intitulées Data Scientist, ou aussi le machine learning, le NLP, la BI et le data engineering."
+  },
+  {
+    "id": "amb-05",
+    "type": "ambigus",
+    "question": "Quelles offres sont disponibles à partir de septembre 2026 ?",
+    "ids_offres_attendus": [],
+    "faits_attendus": [],
+    "doit_sabstenir": false,
+    "clarification_attendue": "Préciser si « à partir de septembre » inclut les offres qui démarrent en octobre 2026."
+  }
+]
